@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Учебный каталог врачей и клиник Кыргызстана">
+<title>HelpMed — каталог медицинских учреждений</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/app.js" type="module"></script>
+</head>
+<body>
+<header class="top"><div class="wrap top-inner"><a href="#catalog" class="logo"><span class="mark">+</span> HelpMed<span class="kg">.kg</span></a><nav aria-label="Основная навигация"><a href="#catalog">Каталог</a><a href="#saved">Избранное <span id="saved-count">0</span></a></nav></div></header>
+<main class="wrap">
+<section class="hero"><div><p class="kicker">HELP MED · ДЕМО</p><h1>Медицина ближе.</h1><p class="intro">Единый каталог клиник и специалистов Кыргызстана.</p><p class="notice">Учебная версия: все карточки вымышлены. Запись на реальный приём недоступна.</p></div><div class="hero-mark" aria-hidden="true">+</div></section>
+<section id="catalog" aria-labelledby="catalog-title">
+<div class="section-head"><div><h2 id="catalog-title">Найти специалиста</h2><p class="muted">Поиск по специальности, городу или названию.</p></div><div class="tabs" aria-label="Тип каталога"><button id="tab-doctors" aria-pressed="true" type="button">Врачи</button><button id="tab-clinics" aria-pressed="false" type="button">Клиники</button></div></div>
+<form id="filters" class="filters"><label>Поиск<input type="search" name="q" maxlength="120" placeholder="Например, терапия"></label><label>Город<select name="city"><option value="">Все города</option></select></label><label id="specialty-label">Специальность<select name="specialty"><option value="">Все направления</option></select></label><button type="submit" class="primary">Найти</button></form>
+<p id="status" role="status" class="muted">Загрузка…</p><div id="results" class="cards"></div>
+</section>
+<section id="saved" aria-labelledby="saved-title"><div class="section-head"><div><h2 id="saved-title">Избранное</h2><p class="muted">Сохраняется в этом браузере, без регистрации.</p></div><button id="clear-saved" type="button" class="secondary">Очистить</button></div><div id="saved-results" class="cards"></div></section>
+</main>
+<footer class="wrap"><span>HelpMed · учебный проект</span><span>Не является медицинской консультацией.</span></footer>
+</body>
+</html>

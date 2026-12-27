@@ -1,0 +1,9 @@
+{
+  "name": "helpmed-demo",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Privacy-first demo directory of clinics and specialists",
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {"start":"node server.mjs","test":"node --test","dev":"node --watch server.mjs"}
+}

@@ -1,0 +1,15 @@
+{
+  "clinics": [
+    {"id":"c1","name":"Учебная клиника А","city":"Бишкек","district":"Ленинский","description":"Демонстрационная многопрофильная клиника."},
+    {"id":"c2","name":"Учебная клиника Б","city":"Бишкек","district":"Октябрьский","description":"Демонстрационная семейная клиника."},
+    {"id":"c3","name":"Учебная клиника В","city":"Ош","district":"Центр","description":"Демонстрационный медицинский центр."}
+  ],
+  "doctors":[
+    {"id":"d1","name":"Специалист А","specialty":"Терапия","clinicId":"c1","experience":8},
+    {"id":"d2","name":"Специалист Б","specialty":"Стоматология","clinicId":"c1","experience":5},
+    {"id":"d3","name":"Специалист В","specialty":"Педиатрия","clinicId":"c2","experience":10},
+    {"id":"d4","name":"Специалист Г","specialty":"Неврология","clinicId":"c2","experience":7},
+    {"id":"d5","name":"Специалист Д","specialty":"Терапия","clinicId":"c3","experience":12},
+    {"id":"d6","name":"Специалист Е","specialty":"Офтальмология","clinicId":"c3","experience":6}
+  ]
+}
