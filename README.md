@@ -27,5 +27,11 @@ Open http://127.0.0.1:3000. Set PORT to select another port. The server binds to
 ## API
 GET /api/health returns status. GET /api/catalog accepts optional q, city, and specialty query parameters. All other API paths return JSON 404.
 
-## Contribution and publication
-This is an independent reimplementation of the prototype's general directory concept, with new code and fictional data. The original archive remains unchanged. No claims are made about active users or partnerships. Before public release, confirm rights to any contributed material and choose a license. This draft does not grant an open-source license automatically. Production use would require verified directory records, appropriate privacy and security review, accessibility testing, and a separate integration with participating providers.
+## Contributing
+Use fictional records only. Include steps to reproduce a bug or a test for a change. Run `npm test` before opening a pull request. Do not include patient details or private contact information.
+
+## Project status
+This early prototype uses fictional data. A live deployment would require verified directory records, privacy and security review, accessibility testing and integration with participating providers.
+
+## License
+The code in this repository is available under the [MIT License](LICENSE).
